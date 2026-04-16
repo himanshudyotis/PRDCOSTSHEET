@@ -1,0 +1,32 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Apr 08 2026 23:33:37 GMT+0530 (India Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://bibawebdisp.bibaapps.com:50500/sap/opu/odata4/sap/zui_prd_cost_sheet/srvd/sap/zsd_prd_cost_sheet/0001/",
+    "appName": "zprdcostsheet",
+    "appTitle": "Production cost sheet",
+    "appDescription": "Production cost sheet",
+    "appNamespace": "zprdcostsheet",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.14",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.21.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZC_PRD_COST_SHEET"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "None"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
